@@ -2,5 +2,6 @@
 __pycache__/
 .ipynb_checkpoints/
 data/
-models/
+models/*
+!models/*.csv
 Sources/*.docx
